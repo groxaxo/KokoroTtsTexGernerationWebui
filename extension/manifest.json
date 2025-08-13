@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Kokoro TTS On-Device",
+  "version": "1.0",
+  "description": "On-device Text-to-Speech using Kokoro TTS for Oobabooga Text Generation WebUI.",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*/"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*/"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "kokoro-worker.js",
+        "*.onnx"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

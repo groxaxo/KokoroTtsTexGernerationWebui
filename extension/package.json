@@ -1,0 +1,23 @@
+{
+  "name": "kokoro-tts-on-device-extension",
+  "version": "1.0.0",
+  "description": "On-device Text-to-Speech using Kokoro TTS for Oobabooga Text Generation WebUI.",
+  "main": "background.js",
+  "scripts": {
+    "build": "webpack --config webpack.config.js"
+  },
+  "keywords": [
+    "tts",
+    "kokoro",
+    "oobabooga"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "kokoro-js": "^1.2.1"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4"
+  }
+}
